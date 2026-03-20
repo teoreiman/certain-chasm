@@ -1,0 +1,67 @@
+---
+import "../styles/style.css";
+---
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard del Clima</title>
+<link rel="stylesheet" href="/clima_front/styles/style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🌤 Dashboard del Clima</h1>
+<p>Seleccioná una ciudad</p>
+</header>
+
+<main>
+
+<section class="card">
+<h2>Clima actual</h2>
+
+<div class="weather">
+
+<p id="city">Buenos Aires</p>
+<p id="temp">25°C</p>
+<p id="estado">Soleado</p>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Pronóstico semanal</h2>
+
+<ul id="forecast">
+<li>Lunes - 24°C</li>
+<li>Martes - 22°C</li>
+<li>Miércoles - 20°C</li>
+<li>Jueves - 23°C</li>
+<li>Viernes - 25°C</li>
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Elegir ciudad</h2>
+
+<div class="cities">
+
+<button onclick="changeCity('xires')">Buenos Aires</button>
+<button onclick="changeCity('madrid')">Madrid</button>
+<button onclick="changeCity('paris')">París</button>
+<button onclick="changeCity('tokyo')">Tokio</button>
+<button onclick="changeCity('newyork')">New York</button>
+
+</div>
+
+</section>
+
+</main>
+</body>
+<script src="/clima_front/src/scripts/index.js"></script>
+</html>
